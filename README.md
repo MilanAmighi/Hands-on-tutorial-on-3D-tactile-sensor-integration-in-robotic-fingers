@@ -223,7 +223,7 @@ Once your environment is installed and the gripper is assembled, connect the ESP
 
 ## 🙏 Acknowledgements
 
-This project was made possible with the support of **VLAIO** under the Skinaxis project and the **euRobin EU project**. We would also like to sincerely thank:
+This project was made possible with the support of **VLAIO** under the Skinaxis project, the Belgian FPS Policy and Support under grant NEMODEI2, [**Ressort EU project**](https://researchportal.vub.be/en/projects/ressort-resilient-efficient-soft-and-sustainable-optimized-roboti/) and the [**euRobin EU project**](https://www.eurobin-project.eu/). We would also like to sincerely thank:
 - **Melexis**, for making this tutorial possible by providing the Tactaxis® sensors
 - **ICRA organisers**, for the opportunity to present to the robotics community
 - **Pollen Robotics**, for supporting the project with the PincOpen gripper platform
