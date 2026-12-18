@@ -13,8 +13,6 @@ Despite skin being our largest sensory organ, touch remains underused in robotic
 
 This hands-on tutorial introduces an affordable, compact, and robust 3D tactile sensor developed by Melexis: the **Tactaxis® 3D force sensor**, which uses automotive-grade Hall-effect technology to measure both normal and shear forces simultaneously. The Tactaxis sensor measures three-axis forces on each of its four taxels, with a range of 5N in the normal direction and 2N in shear *per taxel*, a resolution of 30mN, an accuracy of 10% of full scale and a precision of 1% of full scale. All four taxels are read at 500Hz, and the stray magnetic field immunity makes the measurements robust in a robotic environment. It is also cost-effective, compact, light, easy to use and scalable into arrays.
 
-Notes:
-
 ![Melexis Tactaxis 3D Force Sensor](Pictures/Sensor.png)
 
 <p align="center">
