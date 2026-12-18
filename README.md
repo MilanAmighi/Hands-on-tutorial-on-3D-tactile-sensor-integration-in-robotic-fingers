@@ -11,7 +11,9 @@
 
 Despite skin being our largest sensory organ, touch remains underused in robotics. Tactile sensing is vital for safe and dexterous manipulation, human-robot interaction, and wearable devices, yet most robotic sensors measure only normal pressure. We live among materials with distinct rigidity, friction, weight, and texture, differences that humans intuitively perceive through touch. Robots can already move, see, and hear; the next frontier is enabling them to truly *feel*, so they can grasp delicate and deformable objects while accounting for each object's physical properties.
 
-This hands-on tutorial introduces an affordable, compact, and robust 3D tactile sensor developed by Melexis: the **Tactaxis® 3D force sensor**, which uses automotive-grade Hall-effect technology to measure both normal and shear forces simultaneously.
+This hands-on tutorial introduces an affordable, compact, and robust 3D tactile sensor developed by Melexis: the **Tactaxis® 3D force sensor**, which uses automotive-grade Hall-effect technology to measure both normal and shear forces simultaneously. The Tactaxis sensor measures three-axis forces on each of its four taxels, with a range of 5N in the normal direction and 2N in shear *per taxel*, a resolution of 30mN, an accuracy of 10% of full scale and a precision of 1% of full scale. All four taxels are read at 500Hz, and the stray magnetic field immunity makes the measurements robust in a robotic environment. It is also cost-effective, compact, light, easy to use and scalable into arrays.
+
+Notes:
 
 ![Melexis Tactaxis 3D Force Sensor](Pictures/Sensor.png)
 
@@ -28,7 +30,7 @@ Through guided experiments, you will map force signals to interaction dynamics, 
 
 ![Full gripper overview](Pictures/Full_gripper.png)
 
-**Small video of workshop/tutorial presented at ICRA2026:** [▶️ Watch on YouTube](https://www.youtube.com/watch?v=7zQnEL_h0f4)
+**Small video of workshop/tutorial presented at ICRA 2026:** [▶️ Watch on YouTube](https://www.youtube.com/watch?v=7zQnEL_h0f4)
 
 **Concept demonstration on a Robotiq 2F-85 gripper(ITF 2025 with imec):** [▶️ Watch on YouTube](https://www.youtube.com/watch?v=10evZqkg7gM&time_continue=62&source_ve_path=MjM4NTE&embeds_referring_euri=https%3A%2F%2Fmech.vub.ac.be%2F)
 
